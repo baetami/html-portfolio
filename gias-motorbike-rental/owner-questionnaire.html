@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Website questions – Gia's Motorbike Rental</title>
+<style>
+  @page { size: A4; margin: 12mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; color: #14232B; font-size: 10.5pt; line-height: 1.35; }
+  .page { max-width: 182mm; margin: 0 auto; }
+  header { display: flex; align-items: center; gap: 10px; border-bottom: 3px solid #0B6E77; padding-bottom: 7px; }
+  .mark { width: 30px; height: 30px; border-radius: 8px; background: #FFC72C; display: grid; place-items: center; font-weight: 900; font-size: 15pt; }
+  h1 { font-size: 15pt; margin: 0; }
+  .sub { margin: 0; color: #4a5a62; font-size: 9.5pt; }
+  .meta { margin-left: auto; text-align: right; font-size: 9pt; color: #4a5a62; }
+  .meta span { display: inline-block; border-bottom: 1px solid #9aa7ad; width: 38mm; }
+  .intro { margin: 8px 0 4px; font-size: 9.8pt; }
+  h2 { font-size: 10.5pt; margin: 11px 0 4px; padding: 3px 8px; border-radius: 5px; color: #fff; background: #0B6E77; display: flex; justify-content: space-between; }
+  h2 small { font-weight: 600; opacity: .85; }
+  h2.b { background: #E63946; }
+  h2.c { background: #14232B; }
+  ol { margin: 0; padding: 0; list-style: none; counter-reset: q var(--start, 0); }
+  li { counter-increment: q; display: grid; grid-template-columns: 24px 1fr; padding: 3px 0 0; }
+  li::before { content: counter(q) "."; font-weight: 800; color: #0B6E77; }
+  .q b { font-weight: 700; }
+  .q em { color: #4a5a62; font-style: normal; font-size: 9pt; }
+  .line { display: block; border-bottom: 1px solid #b7c2c7; height: 15px; }
+  .line + .line { height: 17px; }
+  .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 3px 16px; margin: 4px 0 0; padding: 0; list-style: none; }
+  .checks li { display: block; padding: 0; counter-increment: none; }
+  .checks li::before { content: "☐  "; color: #14232B; font-size: 11pt; }
+  footer { margin-top: 10px; padding-top: 6px; border-top: 1px solid #dbe3e6; font-size: 9pt; color: #4a5a62; text-align: center; }
+</style>
+</head>
+<body>
+<div class="page">
+  <header>
+    <div class="mark">G</div>
+    <div>
+      <h1>Website questions: Gia's Motorbike Rental</h1>
+      <p class="sub">Please answer so we can finish your website. Short answers are fine.</p>
+    </div>
+    <div class="meta">Date: <span></span></div>
+  </header>
+
+  <p class="intro">Section A is needed before the site can go live. You can send everything by WhatsApp: text, voice notes or photos are all fine.</p>
+
+  <h2>A. Must answer <small>needed to go live</small></h2>
+  <ol>
+    <li><div class="q"><b>Bikes:</b> Which models do you rent, and how many of each? <em>(e.g. Honda Click 125, Honda BeAT)</em><span class="line"></span></div></li>
+    <li><div class="q"><b>Prices:</b> Daily rate for each bike? Any weekly or monthly rates?<span class="line"></span><span class="line"></span></div></li>
+    <li><div class="q"><b>Deposit:</b> Is there one? How much, and is it cash or an ID?<span class="line"></span></div></li>
+    <li><div class="q"><b>Requirements:</b> Is a driver's license needed? Which ID? Minimum age?<span class="line"></span></div></li>
+    <li><div class="q"><b>Included:</b> How many helmets per bike? Anything else included?<span class="line"></span></div></li>
+    <li><div class="q"><b>Delivery:</b> Do you deliver to hotels or the airport? Which areas, and is there a fee?<span class="line"></span></div></li>
+    <li><div class="q"><b>Location:</b> Exact address or town, plus your Google Maps share link.<span class="line"></span></div></li>
+    <li><div class="q"><b>Contact:</b> Is <b>WhatsApp +63 938 555 4049</b> correct for the website? Is <b>+63 998 296 4296</b> for calls and SMS?<span class="line"></span></div></li>
+    <li><div class="q"><b>Payment:</b> Cash, GCash or card? Is a downpayment needed to reserve?<span class="line"></span></div></li>
+  </ol>
+
+  <h2 class="b">B. Important rules <small>avoids problems with customers</small></h2>
+  <ol style="--start: 9">
+    <li><div class="q"><b>Damage and breakdowns:</b> Who pays for damage, theft or a flat tire? What should a rider do if the bike breaks down?<span class="line"></span><span class="line"></span></div></li>
+    <li><div class="q"><b>Fuel, late return and cancellation:</b> What fuel level at return? Late fee? Cancellation and refund policy?<span class="line"></span><span class="line"></span></div></li>
+  </ol>
+
+  <h2 class="c">C. Please send <small>by WhatsApp</small></h2>
+  <ul class="checks">
+    <li>Your logo, if you have one</li>
+    <li>2–3 photos of each bike</li>
+    <li>2–3 Google reviews we may quote</li>
+    <li>Facebook / Instagram page links</li>
+  </ul>
+
+  <h2 class="c">D. Website setup</h2>
+  <ol style="--start: 11">
+    <li><div class="q"><b>Domain name:</b> What web address would you like? <em>(e.g. giasmotorbikerental.com, registered in your name)</em><span class="line"></span></div></li>
+    <li><div class="q"><b>Updates:</b> Who will change prices and photos later: you, or your web person?<span class="line"></span></div></li>
+  </ol>
+
+  <footer>Thank you! Once these are answered, the website can go live.</footer>
+</div>
+</body>
+</html>
