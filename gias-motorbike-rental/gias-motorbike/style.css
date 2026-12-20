@@ -1,0 +1,232 @@
+/*
+Theme Name: Gia's Motorbike Rental
+Description: Draft block theme for Gia's Motorbike Rental, Palawan. One-page layout built around WhatsApp booking.
+Version: 0.1.0
+Requires at least: 6.6
+Tested up to: 7.2
+Requires PHP: 7.4
+License: GPLv2 or later
+Text Domain: gias-motorbike
+*/
+
+:root {
+	--sea: var(--wp--preset--color--sea, #0B6E77);
+	--sea-dark: var(--wp--preset--color--sea-dark, #083A40);
+	--sun: var(--wp--preset--color--sun, #FFC72C);
+	--coral: var(--wp--preset--color--coral, #E63946);
+	--sand: var(--wp--preset--color--sand, #FFF7E8);
+	--ink: var(--wp--preset--color--ink, #14232B);
+	--wa: #25D366;
+	--wa-dark: #128C4A;
+	--radius: 20px;
+	--shadow: 0 10px 30px rgba(8, 58, 64, .10);
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { -webkit-font-smoothing: antialiased; }
+.wp-site-blocks > * + * { margin-block-start: 0 !important; }
+.site-main { margin-block-start: 0 !important; }
+.site-main > * + * { margin-block-start: 0; }
+
+/* ---------- Header ---------- */
+.site-header {
+	position: sticky; top: 0; z-index: 50;
+	background: rgba(255, 255, 255, .94);
+	backdrop-filter: blur(10px);
+	border-bottom: 1px solid rgba(20, 35, 43, .08);
+}
+.admin-bar .site-header { top: 32px; }
+.site-header__inner { padding-block: .7rem; }
+.site-header__bar { gap: 1.25rem; }
+.brand { gap: .6rem !important; }
+.brand__mark {
+	display: grid; place-items: center; margin: 0;
+	width: 40px; height: 40px; border-radius: 12px;
+	background: var(--sun); color: var(--ink);
+	font-weight: 900; font-size: 1.3rem; line-height: 1;
+}
+.brand__name { margin: 0; font-weight: 800; font-size: 1.1rem; letter-spacing: -.01em; white-space: nowrap; }
+.brand__name a { color: var(--ink); text-decoration: none; }
+.site-nav { margin-left: auto; font-weight: 600; font-size: .98rem; }
+.site-nav a { color: var(--ink); text-decoration: none; }
+.site-nav a:hover { color: var(--sea); }
+.header-cta .wp-block-button__link { padding: .6rem 1.1rem; font-size: .95rem; }
+
+/* ---------- Buttons ---------- */
+.wp-block-button .wp-block-button__link { transition: transform .15s ease, box-shadow .15s ease, background-color .15s ease; text-decoration: none; }
+.wp-block-button .wp-block-button__link:hover { transform: translateY(-1px); }
+
+.is-style-whatsapp .wp-block-button__link {
+	background: var(--wa) !important; color: #06301a !important;
+	display: inline-flex; align-items: center; justify-content: center; gap: .55rem;
+	box-shadow: 0 6px 18px rgba(37, 211, 102, .35);
+}
+.is-style-whatsapp .wp-block-button__link::before {
+	content: ""; width: 1.2em; height: 1.2em; flex: none;
+	background: currentColor;
+	-webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29.04 23.18 29.04 16S23.2 3 16.04 3Zm5.83 15.67c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.51-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.14 3.08 1.3 3.3c.16.21 2.25 3.43 5.45 4.81.76.33 1.35.52 1.81.67.76.24 1.46.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z'/%3E%3C/svg%3E") center / contain no-repeat;
+	        mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.3.6 4.53 1.74 6.5L3 29l6.68-1.75A12.95 12.95 0 0 0 16.04 29C23.2 29 29.04 23.18 29.04 16S23.2 3 16.04 3Zm5.83 15.67c-.32-.16-1.89-.93-2.18-1.04-.3-.1-.51-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.72-1.73-.98-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.14 3.08 1.3 3.3c.16.21 2.25 3.43 5.45 4.81.76.33 1.35.52 1.81.67.76.24 1.46.21 2 .13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.is-style-whatsapp .wp-block-button__link:hover { background: #3be07a !important; box-shadow: 0 10px 24px rgba(37, 211, 102, .45); }
+
+.is-style-light-outline .wp-block-button__link {
+	background: transparent !important; color: #fff !important;
+	border: 2px solid rgba(255, 255, 255, .55);
+}
+.is-style-light-outline .wp-block-button__link:hover { border-color: #fff; background: rgba(255, 255, 255, .08) !important; }
+
+.is-style-outline .wp-block-button__link { border: 2px solid var(--sea); color: var(--sea); }
+.is-big .wp-block-button__link { font-size: 1.2rem; padding: 1.1rem 2rem; }
+
+/* ---------- Sections ---------- */
+.section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.section > h2, .section > .eyebrow, .section > .section__lead, .section > .big-stars { text-align: center; }
+.eyebrow {
+	margin-bottom: .4rem !important;
+	color: var(--coral); font-weight: 800; font-size: .82rem;
+	letter-spacing: .14em; text-transform: uppercase;
+}
+.section > h2 { margin-top: 0; }
+.section__lead { font-size: 1.15rem; color: #4a5a62; max-width: 620px; margin-inline: auto !important; }
+.center-buttons { margin-top: 2.5rem !important; }
+
+/* ---------- Hero ---------- */
+.hero {
+	position: relative; overflow: hidden; color: #fff;
+	background:
+		radial-gradient(circle at 85% 30%, rgba(255, 199, 44, .35), transparent 38%),
+		linear-gradient(135deg, var(--sea) 0%, var(--sea-dark) 100%);
+	padding-block: clamp(3.5rem, 9vw, 7rem);
+}
+.hero::after {
+	content: ""; position: absolute; left: 0; right: 0; bottom: -1px; height: 70px;
+	background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 70' preserveAspectRatio='none'%3E%3Cpath d='M0 40c180 30 360 30 540 10s360-50 540-30 270 40 360 30v50H0Z' fill='%23FFF7E8'/%3E%3C/svg%3E") bottom / 100% 100% no-repeat;
+}
+.hero h1 { color: #fff; margin-block: .6rem 1rem; }
+.hero__lead { font-size: clamp(1.1rem, 2vw, 1.3rem); color: rgba(255, 255, 255, .88); max-width: 520px; }
+.hero__buttons { margin-top: 1.75rem !important; gap: .75rem; }
+.hero__note { font-size: .92rem; color: rgba(255, 255, 255, .72); margin-top: 1.25rem !important; }
+.rating-chip {
+	display: inline-block; margin: 0;
+	padding: .4rem .9rem; border-radius: 999px;
+	background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .2);
+	font-size: .92rem;
+}
+.rating-chip .stars, .big-stars, .review-card__stars { color: var(--sun); letter-spacing: .08em; }
+.hero__art { position: relative; margin: 0; }
+.hero__art::before {
+	content: ""; position: absolute; inset: 6% 10% 10% 10%;
+	border-radius: 50%; background: var(--sun); opacity: .95;
+}
+.hero__art img { position: relative; width: 100%; height: auto; filter: drop-shadow(0 18px 24px rgba(0, 0, 0, .25)); }
+
+/* ---------- Trust strip ---------- */
+.trust { background: var(--sand); padding-block: 1.5rem 3rem; }
+.trust__row { text-align: center; gap: 1rem !important; }
+.trust__big { margin: 0; font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 900; color: var(--sea); }
+.trust__small { margin: .2rem 0 0 !important; font-size: .95rem; color: #4a5a62; }
+
+/* ---------- Bikes ---------- */
+.bikes { background: var(--sand); padding-top: 2rem; }
+.bike-grid { margin-top: 2.5rem !important; gap: 1.5rem !important; }
+.bike-card {
+	background: #fff; border-radius: var(--radius); box-shadow: var(--shadow);
+	padding: 1.5rem; display: flex; flex-direction: column;
+}
+.bike-card > * { margin-block: 0 !important; }
+.bike-card > * + * { margin-top: .75rem !important; }
+.bike-card__img { margin: -1.5rem -1.5rem 0 !important; padding: 1.75rem 2rem 1rem; background: linear-gradient(180deg, #e9f4f5, #fff); border-radius: var(--radius) var(--radius) 0 0; }
+.bike-card__img img { width: 100%; height: 170px; object-fit: contain; }
+.bike-card__tag {
+	align-self: flex-start; padding: .2rem .7rem; border-radius: 999px;
+	background: rgba(230, 57, 70, .1); color: var(--coral);
+	font-size: .78rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em;
+}
+.bike-card h3 { font-size: 1.4rem; }
+.bike-card p { color: #4a5a62; }
+.specs { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: .4rem; }
+.specs li { padding: .25rem .65rem; border-radius: 8px; background: #eef3f4; font-size: .85rem; font-weight: 600; color: var(--ink); }
+.price { margin-top: auto !important; padding-top: .5rem; color: var(--ink) !important; font-size: 1.05rem; }
+.price strong { font-size: 1.5rem; color: var(--sea); }
+
+/* ---------- Steps ---------- */
+.steps { margin-top: 2.5rem !important; gap: 1.5rem !important; }
+.step { position: relative; padding: 1.75rem; border-radius: var(--radius); background: #fff; border: 2px solid #e6eef0; }
+.step__num {
+	display: grid; place-items: center; margin: 0 0 1rem;
+	width: 48px; height: 48px; border-radius: 50%;
+	background: var(--sea); color: #fff; font-weight: 900; font-size: 1.3rem;
+}
+.step h3 { margin: 0 0 .5rem; }
+.step p { margin: 0; color: #4a5a62; }
+.step .step__num { margin: 0 0 1rem; color: #fff; }
+
+/* ---------- Reviews ---------- */
+.reviews { background: linear-gradient(180deg, #fff, var(--sand)); }
+.big-stars { font-size: 2rem; margin-top: .25rem !important; }
+.review-grid { margin-top: 2rem !important; gap: 1.5rem !important; }
+.review-card { background: #fff; border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.6rem; }
+.review-card > * { margin-block: 0 !important; }
+.review-card > * + * { margin-top: .7rem !important; }
+.review-card__text { font-size: 1.05rem; font-style: italic; }
+.review-card__name { font-weight: 700; font-size: .9rem; color: #4a5a62; }
+
+/* ---------- FAQ ---------- */
+.faq__item {
+	background: #fff; border: 2px solid #e6eef0; border-radius: 14px;
+	padding: 1rem 1.25rem; margin-top: .75rem !important;
+}
+.faq__item summary { font-weight: 700; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--sea); transition: transform .2s; }
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__item p { margin: .75rem 0 0; color: #4a5a62; }
+
+/* ---------- Contact ---------- */
+.contact { background: var(--sea-dark); color: #fff; text-align: center; }
+.contact h2 { color: #fff; }
+.contact .section__lead { color: rgba(255, 255, 255, .8); }
+.contact__alt { margin-top: 2.5rem !important; max-width: 760px; margin-inline: auto !important; }
+.contact__alt p { color: rgba(255, 255, 255, .85); }
+.contact__alt a { color: var(--sun); }
+
+/* ---------- Footer ---------- */
+.site-footer { background: #062a2f; color: rgba(255, 255, 255, .8); font-size: .95rem; }
+.site-footer__inner { padding-block: 3rem 2rem; }
+.site-footer h3 { color: #fff; font-size: 1rem; margin-bottom: .5rem; }
+.site-footer a { color: var(--sun); }
+.footer-brand { font-weight: 900; font-size: 1.2rem; color: #fff; margin-top: 0; }
+.footer-legal { border-top: 1px solid rgba(255, 255, 255, .12); margin-top: 2rem !important; padding-top: 1.25rem; font-size: .85rem; color: rgba(255, 255, 255, .55); }
+.footer-legal p { margin: 0; }
+
+/* ---------- Plain pages ---------- */
+.page-body { padding-block: 3rem 5rem; }
+
+/* ---------- Floating WhatsApp button ---------- */
+.wa-float {
+	position: fixed; right: 18px; bottom: 18px; z-index: 100;
+	display: inline-flex; align-items: center; gap: .55rem;
+	padding: .8rem 1.15rem .8rem .9rem; border-radius: 999px;
+	background: var(--wa); color: #06301a; font-weight: 800; text-decoration: none;
+	box-shadow: 0 10px 28px rgba(0, 0, 0, .25);
+	transition: transform .15s ease;
+}
+.wa-float:hover { transform: translateY(-2px) scale(1.02); color: #06301a; }
+.wa-float .wa-icon { width: 28px; height: 28px; }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+	.header-cta { display: none !important; }
+}
+@media (max-width: 781px) {
+	.hero__art { max-width: 380px; margin-inline: auto; }
+	.trust__row { display: grid !important; grid-template-columns: 1fr 1fr; }
+	.contact__alt { text-align: center; }
+}
+@media (max-width: 600px) {
+	.admin-bar .site-header { top: 0; }
+	.wa-float__label { display: none; }
+	.wa-float { padding: .9rem; }
+	.brand__name { font-size: 1rem; }
+	.is-big .wp-block-button__link { font-size: 1.02rem; padding: 1rem 1.3rem; white-space: nowrap; }
+}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-label="Scooter illustration">
+  <ellipse cx="210" cy="272" rx="170" ry="10" fill="#000" opacity=".12"/>
+  <!-- rear swingarm / engine -->
+  <path d="M95 205 L190 190 L200 215 L110 232 Z" fill="#5b6770"/>
+  <!-- wheels -->
+  <g>
+    <circle cx="105" cy="225" r="45" fill="#1d252b"/>
+    <circle cx="105" cy="225" r="24" fill="#c9d1d6"/>
+    <circle cx="105" cy="225" r="8" fill="#5b6770"/>
+    <circle cx="318" cy="225" r="45" fill="#1d252b"/>
+    <circle cx="318" cy="225" r="24" fill="#c9d1d6"/>
+    <circle cx="318" cy="225" r="8" fill="#5b6770"/>
+  </g>
+  <!-- front fork -->
+  <path d="M300 95 L322 222" stroke="#8a969e" stroke-width="10" stroke-linecap="round"/>
+  <!-- rear body -->
+  <path d="M48 168 Q52 120 118 112 L212 110 Q232 110 232 132 L230 182 Q160 196 62 192 Q46 188 48 168 Z" fill="#E63946"/>
+  <path d="M62 150 Q110 140 200 140" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/>
+  <!-- tail light -->
+  <path d="M48 150 Q46 138 58 132 L64 152 Z" fill="#FFC72C"/>
+  <!-- seat -->
+  <path d="M88 110 Q92 88 124 86 L206 84 Q226 84 222 110 Z" fill="#1d252b"/>
+  <!-- floorboard -->
+  <path d="M226 176 L282 176 L286 192 L222 194 Z" fill="#3a454c"/>
+  <!-- front apron -->
+  <path d="M270 190 Q262 130 284 92 Q292 78 306 80 L318 84 Q312 130 330 168 Q300 186 270 190 Z" fill="#E63946"/>
+  <!-- front fender -->
+  <path d="M282 182 Q318 160 356 184 L350 192 Q318 176 290 194 Z" fill="#E63946"/>
+  <!-- headlight -->
+  <path d="M312 92 Q330 96 326 120 L314 116 Z" fill="#FFF4C2"/>
+  <!-- handlebar -->
+  <path d="M296 84 L290 50" stroke="#3a454c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M262 48 L318 44" stroke="#1d252b" stroke-width="9" stroke-linecap="round"/>
+  <!-- mirrors -->
+  <path d="M272 46 L262 22" stroke="#3a454c" stroke-width="4"/>
+  <ellipse cx="260" cy="18" rx="11" ry="7" fill="#1d252b"/>
+  <path d="M310 44 L318 20" stroke="#3a454c" stroke-width="4"/>
+  <ellipse cx="320" cy="16" rx="11" ry="7" fill="#1d252b"/>
+</svg>
